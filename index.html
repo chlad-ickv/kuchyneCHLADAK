@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Kuchyně CHLAĎÁK – domácí recepty, video návody, ukázky jídel a postupy krok za krokem.">
+<meta name="description" content="Kuchyně CHLAĎÁK – recepty na domácí polévky, video návody a postupy krok za krokem.">
 <title>Kuchyně CHLAĎÁK</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap&subset=latin-ext" rel="stylesheet">
 <style>
 /* VOICE: domácí, srdečná kuchyně – sebevědomá, ne nóbl.
-   IDEA: kuchařská kartotéka a plakát z trhu – recepty jako kartičky, rajčatově červené pásy.
+   IDEA: kuchařská kartotéka a plakát z trhu – recepty jako kartičky, tmavě modré pásy.
    PICTURE: velký ilustrovaný hrnec na sporáku s párou, prkénko se zeleninou.
-   COLOUR/TYPE: rajčatová #b8321f, máslově žlutá #f2c14e, uhlová #1f1d1b na bílé; jediné písmo Nunito (plná čeština).
+   COLOUR/TYPE: tmavě modrá #1b2f5e, máslově žlutá #f2c14e, uhlová #1f1d1b na bílé; jediné písmo Nunito (plná čeština).
    LAYOUT: plný červený úvod, mřížka karet, posuvná galerie, sloupec formuláře, tmavá patička. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#171412);--ink:light-dark(#1f1d1b,#f4eee8);--mut:light-dark(#6b625c,#b3a9a1);--red:#b8321f;--redd:light-dark(#8f2414,#d2533e);--yel:#f2c14e;--card:light-dark(#fff,#221d1a);--line:light-dark(#ece4dc,#3a322d);--soft:light-dark(#fbf5ef,#1d1916)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#171412);--ink:light-dark(#1f1d1b,#f4eee8);--mut:light-dark(#6b625c,#b3a9a1);--red:#1b2f5e;--redd:light-dark(#12224a,#6f8fd6);--yel:#f2c14e;--card:light-dark(#fff,#221d1a);--line:light-dark(#ece4dc,#3a322d);--soft:light-dark(#fbf5ef,#1d1916)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
@@ -40,14 +40,14 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 </style>
 <header class="top"><div class="wrap">
   <a class="logo" href="#uvod">Kuchyně CHLAĎÁK</a>
-  <nav aria-label="Hlavní menu"><a href="#recepty">Recepty</a><a href="#ukazky">Ukázky</a><a href="#postupy">Postupy</a><a href="#vzkazy">Vzkazy</a><a href="#kontakt">Kontakt</a></nav>
+  <nav aria-label="Hlavní menu"><a href="#tyden">Polévka týdne</a><a href="#recepty">Recepty</a><a href="#ukazky">Ukázky</a><a href="#postupy">Postupy</a><a href="#vzkazy">Vzkazy</a><a href="#kontakt">Kontakt</a></nav>
 </div></header>
 
 <style>
 .hero{background:var(--red);color:#fff;padding-top:clamp(24px,4vw,56px);padding-bottom:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:end}
 .hero h1{font-size:clamp(40px,6vw,68px);margin-bottom:.3em}
-.hero p{font-size:18px;max-width:34em;margin:0 0 24px;color:#ffe9e2}
+.hero p{font-size:18px;max-width:34em;margin:0 0 24px;color:#dbe4f5}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:clamp(28px,5vw,64px)}
 .hero .btn{background:#fff;color:var(--red)}
 .pic{width:100%;aspect-ratio:6/5;display:block}
@@ -58,9 +58,9 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 </style>
 <section class="band hero" id="uvod"><div class="wrap">
   <div>
-    <h1>Vařím poctivě, doma a rád se dělím</h1>
-    <p>Recepty z mé kuchyně – psané i natočené. Ukázky hotových jídel, postupy krok za krokem a místo, kde mi můžete nechat vzkaz i fotku svého výtvoru.</p>
-    <div class="cta"><a class="btn" href="#recepty">Prohlédnout recepty</a><a class="btn alt" href="#vzkazy">Nechat vzkaz</a></div>
+    <h1>Polévky, které hřejí u srdce</h1>
+    <p>Poctivé polévky z mé kuchyně – od čirého vývaru po kulajdu. Psané i natočené recepty, postupy krok za krokem a místo, kde mi můžete nechat vzkaz i fotku své polévky.</p>
+    <div class="cta"><a class="btn" href="#recepty">Recepty na polévky</a><a class="btn alt" href="#vzkazy">Nechat vzkaz</a></div>
   </div>
   <svg class="pic" viewBox="0 0 600 500" role="img" aria-label="Ilustrace: hrnec s kouřící polévkou na sporáku a prkénko se zeleninou">
     <defs>
@@ -69,7 +69,7 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
       <radialGradient id="tom" cx=".35" cy=".35"><stop offset="0" stop-color="#ff7a5c"/><stop offset="1" stop-color="#c22a14"/></radialGradient>
       <g id="leaf"><path d="M0 0c10-14 26-16 34-12C28 2 14 8 0 0z" fill="#4f9a3a"/></g>
     </defs>
-    <rect x="0" y="420" width="600" height="80" fill="#8f2414"/>
+    <rect x="0" y="420" width="600" height="80" fill="#12224a"/>
     <rect x="0" y="412" width="600" height="12" fill="#f2c14e"/>
     <ellipse cx="250" cy="410" rx="190" ry="16" fill="#000" opacity=".22"/>
     <g class="steam" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8">
@@ -93,6 +93,43 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 </div></section>
 
 <style>
+.week{background:var(--soft)}
+.wk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--card);border:2px solid var(--line);border-radius:28px;padding:clamp(20px,4vw,48px);position:relative}
+.badge{display:inline-block;background:var(--yel);color:#1f1d1b;font-weight:900;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.wk h2{font-size:clamp(32px,4.6vw,50px)}
+.wk p{font-size:17px;max-width:36em}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 24px;padding:0;list-style:none}
+.facts li{background:var(--soft);border-radius:12px;padding:8px 14px;font-weight:700;white-space:nowrap}
+.wk svg{width:100%;max-width:440px;display:block;margin:0 auto;aspect-ratio:1}
+@media(max-width:700px){.wk{grid-template-columns:1fr}.wk svg{order:-1;max-width:300px}}
+</style>
+<section class="band week" id="tyden"><div class="wrap"><div class="wk">
+  <div>
+    <span class="badge">Polévka týdne</span>
+    <h2>Francouzská cibulačka</h2>
+    <p>Hodina trpělivosti u plotny a cibule se promění v hustý, sladce karamelový vývar. Navrch křupavá bageta a pořádná vrstva zapečeného sýra. Tenhle týden ji vařím pořád dokola.</p>
+    <ul class="facts"><li>⏱ 1,5 hodiny</li><li>4 porce</li><li>Střední náročnost</li><li>Zapékaná</li></ul>
+    <button class="btn" id="wkb" type="button">Zobrazit recept</button>
+  </div>
+  <svg viewBox="0 0 400 400" role="img" aria-label="Ilustrace: miska francouzské cibulačky se zapečeným sýrem a bagetou">
+    <defs>
+      <radialGradient id="ch" cx=".45" cy=".35"><stop offset="0" stop-color="#ffe08a"/><stop offset=".7" stop-color="#e9a83a"/><stop offset="1" stop-color="#b8701e"/></radialGradient>
+      <linearGradient id="bw" x1="0" x2="1"><stop offset="0" stop-color="#1b2f5e"/><stop offset=".55" stop-color="#2f4a8a"/><stop offset="1" stop-color="#12224a"/></linearGradient>
+    </defs>
+    <circle cx="200" cy="210" r="175" fill="var(--soft)"/>
+    <ellipse cx="200" cy="330" rx="150" ry="20" fill="#000" opacity=".15"/>
+    <path d="M60 190h280l-24 120a30 30 0 0 1-29 24H113a30 30 0 0 1-29-24z" fill="url(#bw)"/>
+    <rect x="22" y="200" width="46" height="22" rx="11" fill="#1b2f5e"/><rect x="332" y="200" width="46" height="22" rx="11" fill="#1b2f5e"/>
+    <ellipse cx="200" cy="190" rx="142" ry="30" fill="#7a4418"/>
+    <path d="M66 188c20-46 248-46 268 0c-10 16-36 22-50 20c-8 14-30 12-40 4c-14 12-44 12-58 0c-12 10-36 12-46 0c-20 8-62 0-74-24z" fill="url(#ch)"/>
+    <path d="M100 196c-4 22 4 36 2 52M168 206c0 18 6 26 2 40M260 204c2 16-4 30 0 44" stroke="#e9a83a" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <g fill="#b8701e" opacity=".55"><circle cx="150" cy="168" r="6"/><circle cx="230" cy="160" r="7"/><circle cx="270" cy="178" r="5"/><circle cx="190" cy="182" r="4"/></g>
+    <g transform="rotate(-18 300 120)"><rect x="250" y="96" width="120" height="44" rx="22" fill="#d89a52"/><path d="M270 106l12 20M300 104l12 22M330 104l12 22" stroke="#f6dcae" stroke-width="5" stroke-linecap="round"/></g>
+    <path d="M90 120c10 8 12 20 6 30" stroke="#5e8f3a" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="92" cy="118" r="4" fill="#5e8f3a"/><circle cx="99" cy="130" r="4" fill="#5e8f3a"/>
+  </svg>
+</div></div></section>
+
+<style>
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 24px}
 .tools input{flex:1 1 220px;min-height:44px;font:16px Nunito;padding:0 16px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
 .chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Nunito;cursor:pointer}
@@ -109,10 +146,10 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .empty{padding:40px;text-align:center;color:var(--mut);border:2px dashed var(--line);border-radius:18px}
 </style>
 <section class="band" id="recepty"><div class="wrap">
-  <h2>Recepty</h2>
+  <h2>Recepty na polévky</h2>
   <p class="note">Ukázkové recepty – nahraďte je svými (stačí mi poslat text a odkaz na video).</p>
   <div class="tools">
-    <input id="q" type="search" placeholder="Hledat recept nebo surovinu…" aria-label="Hledat recept">
+    <input id="q" type="search" placeholder="Hledat polévku nebo surovinu…" aria-label="Hledat polévku">
     <div id="cats" style="display:flex;gap:8px;flex-wrap:wrap"></div>
   </div>
   <div class="grid" id="rgrid"></div>
@@ -124,7 +161,7 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .sheet{background:var(--bg);border-radius:22px;max-width:880px;width:100%;overflow:hidden}
 .sheet .head{background:var(--red);color:#fff;padding:28px clamp(18px,4vw,40px);position:relative}
 .sheet .head h2{font-size:clamp(28px,4vw,40px);padding-right:50px}
-.sheet .head .meta{color:#ffe0d8}
+.sheet .head .meta{color:#c9d6ef}
 .x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--red);font:800 22px sans-serif;cursor:pointer}
 .sbody{padding:clamp(18px,4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px}
 .sbody ul{padding-left:1.1em;margin:0}.sbody li{margin:4px 0}
@@ -157,9 +194,9 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .gnav button{width:48px;height:48px;border-radius:50%;border:0;background:var(--red);color:#fff;font:800 20px sans-serif;cursor:pointer}
 </style>
 <section class="band gal" id="ukazky"><div class="wrap">
-  <h2>Ukázky mé práce</h2>
-  <p class="note">Ilustrační náhledy – sem patří vaše fotografie hotových jídel.</p>
-  <div class="strip" id="strip" tabindex="0" aria-label="Galerie hotových jídel"></div>
+  <h2>Z mého hrnce</h2>
+  <p class="note">Ilustrační náhledy – sem patří vaše fotografie polévek.</p>
+  <div class="strip" id="strip" tabindex="0" aria-label="Galerie polévek"></div>
   <div class="gnav"><button id="gp" aria-label="Předchozí">←</button><button id="gn" aria-label="Další">→</button></div>
 </div></section>
 
@@ -174,8 +211,8 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .tech ol{margin:0;padding:18px 22px 22px 42px}.tech li{margin:6px 0}
 </style>
 <section class="band" id="postupy"><div class="wrap">
-  <h2>Postupy a techniky</h2>
-  <p>Základy, na kterých stojí většina mých receptů. Rozklikněte a vařte se mnou.</p>
+  <h2>Polévkové základy</h2>
+  <p>Techniky, na kterých stojí každá dobrá polévka. Rozklikněte a vařte se mnou.</p>
   <div class="tech" id="tech"></div>
 </div></section>
 
@@ -196,7 +233,7 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .m p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .m img{display:block;max-width:100%;max-height:320px;border-radius:12px;margin-top:10px}
 .m small{color:var(--mut)}
-.msgs .note{color:#ffe0d8}
+.msgs .note{color:#c9d6ef}
 .priv{margin-top:20px;background:rgba(0,0,0,.18);border-radius:16px;padding:16px 18px}
 .priv table{width:100%;border-collapse:collapse;font-size:14px}.priv td,.priv th{padding:6px 8px;border-bottom:1px solid rgba(255,255,255,.2);text-align:left}
 @media(max-width:760px){.mwrap{grid-template-columns:1fr}}
@@ -204,7 +241,7 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band msgs" id="vzkazy"><div class="wrap mwrap">
   <div>
     <h2>Nechte mi vzkaz</h2>
-    <p>Uvařili jste něco podle mě? Pochlubte se fotkou, napište, co se povedlo, nebo se zeptejte. Vzkaz i kontakt dorazí přímo mně – nikde se nezveřejňují.</p>
+    <p>Uvařili jste polévku podle mě? Pochlubte se fotkou, napište, co se povedlo, nebo se zeptejte. Vzkaz i kontakt dorazí přímo mně – nikde se nezveřejňují.</p>
     <form class="form" id="mf" name="vzkaz" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" action="/">
       <input type="hidden" name="subject" value="Nový vzkaz z webu Kuchyně CHLAĎÁK">
       <p hidden><label>Nevyplňujte: <input name="bot-field"></label></p>
@@ -238,11 +275,11 @@ a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(max-width:700px){.foot .wrap{grid-template-columns:1fr}}
 </style>
 <footer class="band foot" id="kontakt"><div class="wrap">
-  <div><h2>Sledujte moji kuchyni</h2><p>Nová videa, fotky z kuchyně i rychlé tipy najdete na sociálních sítích. Napište mi tam, nebo zanechte vzkaz výše.</p></div>
+  <div><h2>Sledujte moji kuchyni</h2><p>Nová videa, fotky polévek i rychlé tipy najdete na sociálních sítích. Napište mi tam, nebo zanechte vzkaz výše.</p></div>
   <div class="soc">
     <a class="ig" id="lig" href="https://www.instagram.com/"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg><div>Instagram<span>Fotky a stories</span></div></a>
     <a class="fb" id="lfb" href="https://www.facebook.com/"><svg viewBox="0 0 24 24" fill="#fff"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg><div>Facebook<span>Novinky a akce</span></div></a>
-    <a class="ytb" id="lyt" href="https://www.youtube.com/"><svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="4" fill="#fff"/><path d="M10 9l5 3-5 3z" fill="#e62117"/></svg><div>YouTube<span>Video recepty</span></div></a>
+    <a class="ytb" id="lyt" href="https://www.youtube.com/"><svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="4" fill="#fff"/><path d="M10 9l5 3-5 3z" fill="#e62117"/></svg><div>YouTube<span>Video recepty polévek</span></div></a>
   </div>
   <p class="copy" style="grid-column:1/-1">© <span id="yr"></span> Kuchyně CHLAĎÁK · Recepty a fotografie jsou majetkem autora.</p>
 </div></footer>
@@ -255,56 +292,68 @@ const SOCIAL={ig:"https://www.instagram.com/",fb:"https://www.facebook.com/",yt:
 const yts=q=>"https://www.youtube.com/results?search_query="+encodeURIComponent(q);
 
 const R=[
- {n:"Svíčková na smetaně",c:"Hlavní jídla",t:"3 h",d:"Střední",p:4,col:"#f2c14e",ic:"plate",v:yts("svíčková na smetaně recept"),
-  i:[[800,"g","hovězí zadní (válec)"],[150,"g","slaniny"],[2,"ks","mrkve"],[1,"ks","petržel"],[0.25,"ks","celeru"],[1,"ks","cibule"],[250,"ml","smetany ke šlehání"],[2,"lžíce","plnotučné hořčice"],[1,"lžíce","cukru"],[1,"ks","citron"],[5,"ks","kuliček nového koření"],[3,"ks","bobkové listy"]],
-  s:["Maso prošpikujte slaninou, osolte a opepřete.","Kořenovou zeleninu a cibuli nakrájejte na kostky a osmahněte do zlatova.","Přidejte maso, koření, zalijte vodou a duste přikryté v troubě 2,5 h při 160 °C.","Maso vyndejte, zeleninu rozmixujte s výpekem, přidejte smetanu a hořčici.","Dochuťte cukrem, citronem a solí. Podávejte s knedlíkem, brusinkami a šlehačkou."],
-  tip:"Omáčku nechte den odležet – druhý den je nejlepší."},
- {n:"Kulajda",c:"Polévky",t:"45 min",d:"Snadná",p:4,col:"#fbe3a8",ic:"bowl",v:yts("kulajda recept"),
-  i:[[4,"ks","brambory"],[200,"g","hub (lesních nebo žampionů)"],[250,"ml","zakysané smetany"],[1,"lžíce","hladké mouky"],[4,"ks","vejce"],[1,"svazek","kopru"],[2,"lžíce","octa"],[1,"l","vody"]],
+ {n:"Francouzská cibulačka",c:"Ze světa",t:"1,5 h",d:"Střední",p:4,col:"#f3d9a6",soup:"#9a5a22",week:true,v:yts("francouzská cibulová polévka recept"),
+  i:[[1,"kg","žluté cibule"],[50,"g","másla"],[1,"lžíce","oleje"],[1,"lžička","cukru"],[1,"lžíce","hladké mouky"],[150,"ml","suchého bílého vína"],[1.2,"l","hovězího vývaru"],[3,"snítky","tymiánu"],[1,"ks","bobkový list"],[0.5,"ks","bagety"],[150,"g","sýra gruyère nebo ementálu"]],
+  s:["Cibuli oloupejte, rozpulte a nakrájejte na tenké půlměsíčky.","V širokém hrnci rozpusťte máslo s olejem, přidejte cibuli a špetku soli.","Na mírném ohni ji karamelizujte 45–60 minut za častého míchání, až je hnědá a sladká. Ke konci přisypte cukr.","Zaprašte moukou, 2 minuty míchejte a podlijte vínem, nechte odpařit.","Zalijte vývarem, přidejte tymián a bobkový list a 30 minut jemně vařte. Dochuťte solí a pepřem.","Plátky bagety opečte v troubě dozlatova.","Polévku nalijte do žáruvzdorných misek, navrch dejte krutony a hodně strouhaného sýra.","Zapečte pod grilem při 220 °C asi 5 minut, až sýr zezlátne a bublá."],
+  tip:"Cibuli nespěchejte – celé kouzlo je v pomalé karamelizaci. Když se začne chytat, podlijte lžící vody."},
+ {n:"Kulajda",c:"Zahuštěné",t:"45 min",d:"Snadná",p:4,col:"#fbe3a8",soup:"#f3e2b8",v:yts("kulajda recept"),
+  i:[[4,"ks","brambory"],[200,"g","hub (lesních nebo žampionů)"],[250,"ml","zakysané smetany"],[1,"lžíce","hladké mouky"],[4,"ks","vejce"],[1,"svazek","kopru"],[2,"lžíce","octa"],[1,"l","vody"],[1,"lžička","kmínu"]],
   s:["Brambory nakrájejte na kostky a vařte v osolené vodě s kmínem.","Přidejte houby a vařte dalších 10 minut.","Smetanu rozmíchejte s moukou a vlijte do polévky, 5 minut provařte.","Dochuťte octem a koprem.","Do talíře přidejte ztracené vejce."],
   tip:"Ztracené vejce: vodu s octem roztočte a vejce vpusťte do víru na 3 minuty."},
- {n:"Domácí kváskový chléb",c:"Pečení",t:"24 h",d:"Náročná",p:1,col:"#e8c9a0",ic:"bread",v:yts("kváskový chléb postup"),
-  i:[[500,"g","chlebové mouky"],[350,"ml","vody"],[100,"g","aktivního kvásku"],[10,"g","soli"]],
-  s:["Smíchejte mouku a vodu, nechte 1 h odpočinout (autolýza).","Přidejte kvásek a sůl, zapracujte.","Během 4 hodin 4× přeložte těsto.","Vytvarujte bochník, dejte do ošatky a přes noc do lednice.","Pečte v litinovém hrnci 20 min pod pokličkou při 250 °C, pak 25 min bez ní při 230 °C."],
-  tip:"Chléb krájejte až po úplném vychladnutí."},
- {n:"Bramboráky po babičce",c:"Hlavní jídla",t:"40 min",d:"Snadná",p:4,col:"#f6d48a",ic:"pan",v:yts("bramboráky recept"),
-  i:[[1,"kg","brambor"],[2,"ks","vejce"],[4,"stroužky","česneku"],[3,"lžíce","hladké mouky"],[1,"lžíce","majoránky"],[1,"lžička","kmínu"],[200,"ml","sádla nebo oleje"]],
-  s:["Brambory nastrouhejte najemno a vymačkejte přebytečnou vodu.","Přidejte vejce, prolisovaný česnek, mouku, majoránku, kmín a sůl.","Na rozpáleném tuku smažte tenké placky dozlatova z obou stran.","Nechte okapat na papírové utěrce."],
-  tip:"Škrob, který se usadí z vymačkané vody, vraťte zpět do těsta."},
- {n:"Jahodové knedlíky z tvarohového těsta",c:"Sladké",t:"50 min",d:"Střední",p:4,col:"#ffc2b8",ic:"dumpling",v:yts("tvarohové knedlíky s jahodami"),
-  i:[[250,"g","tvarohu"],[1,"ks","vejce"],[150,"g","polohrubé mouky"],[20,"g","másla"],[300,"g","jahod"],[100,"g","másla na polití"],[50,"g","moučkového cukru"]],
-  s:["Smíchejte tvaroh, vejce, změklé máslo, mouku a špetku soli.","Těsto nechte 20 min odpočinout v chladu.","Obalte jahody těstem a uzavřete do kuliček.","Vařte v osolené vodě 6–8 minut.","Podávejte s rozpuštěným máslem, cukrem a tvarohem."],
-  tip:"Mokrýma rukama se těsto tvaruje mnohem snáz."},
- {n:"Hovězí vývar",c:"Polévky",t:"5 h",d:"Snadná",p:6,col:"#f2c14e",ic:"bowl",v:yts("hovězí vývar postup"),
-  i:[[1,"kg","hovězích kostí"],[500,"g","hovězího žebra"],[2,"ks","mrkve"],[1,"ks","petržel"],[0.5,"ks","celeru"],[1,"ks","cibule"],[3,"l","studené vody"]],
-  s:["Kosti a maso zalijte studenou vodou a pomalu přiveďte k varu.","Sbírejte pěnu, dokud se netvoří.","Přidejte zeleninu a opálenou cibuli.","Táhněte 4–5 hodin těsně pod bodem varu.","Přeceďte přes plátno a osolte až nakonec."],
-  tip:"Vývar nesmí bublat – zůstane krásně čirý."}
+ {n:"Hovězí vývar s nudlemi",c:"Vývary",t:"5 h",d:"Snadná",p:6,col:"#f2c14e",soup:"#e7a03c",v:yts("hovězí vývar postup"),
+  i:[[1,"kg","hovězích kostí"],[500,"g","hovězího žebra"],[2,"ks","mrkve"],[1,"ks","petržel"],[0.5,"ks","celeru"],[1,"ks","cibule"],[3,"l","studené vody"],[150,"g","nudlí"]],
+  s:["Kosti a maso zalijte studenou vodou a pomalu přiveďte k varu.","Sbírejte pěnu, dokud se netvoří.","Přidejte zeleninu a opálenou cibuli.","Táhněte 4–5 hodin těsně pod bodem varu.","Přeceďte, osolte a podávejte s nudlemi, masem a zeleninou."],
+  tip:"Vývar nesmí bublat – zůstane krásně čirý."},
+ {n:"Česnečka se sýrem",c:"Zahuštěné",t:"30 min",d:"Snadná",p:4,col:"#fdf0c4",soup:"#f1d98a",v:yts("česnečka recept"),
+  i:[[4,"ks","brambory"],[6,"stroužků","česneku"],[1,"l","vody nebo vývaru"],[1,"lžíce","sádla"],[1,"lžička","kmínu"],[1,"lžička","majoránky"],[100,"g","eidamu"],[4,"plátky","chleba na krutony"]],
+  s:["Na sádle orestujte kmín, zalijte vodou a přidejte brambory na kostičky.","Vařte doměkka, asi 15 minut.","Stáhněte z plotny a vmíchejte prolisovaný česnek a majoránku.","Chléb nakrájejte na kostky a opečte dozlatova.","Do talíře dejte krutony a strouhaný sýr, zalijte polévkou."],
+  tip:"Česnek už nevařte – ztratil by sílu."},
+ {n:"Gulášová polévka",c:"Zahuštěné",t:"1,5 h",d:"Střední",p:6,col:"#f4b393",soup:"#b5482a",v:yts("gulášová polévka recept"),
+  i:[[400,"g","hovězí plece"],[3,"ks","cibule"],[2,"lžíce","sladké papriky"],[1,"lžička","pálivé papriky"],[2,"lžíce","rajčatového protlaku"],[4,"ks","brambory"],[1.5,"l","vody"],[3,"stroužky","česneku"],[1,"lžička","kmínu"]],
+  s:["Cibuli pomalu osmahněte na sádle dozlatova.","Přidejte maso na kostičky a zatáhněte ze všech stran.","Stáhněte z ohně, vmíchejte papriku a protlak, hned podlijte vodou.","Duste 1 hodinu, pak přidejte brambory a vařte doměkka.","Dochuťte česnekem, kmínem, majoránkou a solí."],
+  tip:"Papriku nikdy nepřipalte – zhořkne."},
+ {n:"Zelňačka s klobásou",c:"Zahuštěné",t:"50 min",d:"Snadná",p:6,col:"#f8d5c0",soup:"#d98a5c",v:yts("zelňačka recept"),
+  i:[[500,"g","kysaného zelí"],[200,"g","klobásy"],[4,"ks","brambory"],[1,"ks","cibule"],[1,"lžíce","sladké papriky"],[200,"ml","zakysané smetany"],[1,"lžíce","hladké mouky"],[1.5,"l","vody"]],
+  s:["Na kostičky nakrájenou cibuli a klobásu orestujte.","Přidejte papriku, zelí a zalijte vodou.","Vařte 20 minut, pak přidejte brambory.","Smetanu rozmíchejte s moukou a polévku zahustěte.","Provařte 5 minut a dochuťte solí a pepřem."],
+  tip:"Příliš kyselé zelí krátce propláchněte."},
+ {n:"Dýňový krém",c:"Krémové",t:"40 min",d:"Snadná",p:4,col:"#ffd6a5",soup:"#e9862b",v:yts("dýňová polévka recept"),
+  i:[[1,"kg","dýně Hokkaido"],[1,"ks","cibule"],[2,"stroužky","česneku"],[1,"kousek","zázvoru"],[800,"ml","zeleninového vývaru"],[200,"ml","kokosového mléka"],[2,"lžíce","dýňových semínek"]],
+  s:["Cibuli, česnek a zázvor zpěňte na oleji.","Přidejte dýni na kostky (Hokkaido se neloupe) a zalijte vývarem.","Vařte 20 minut doměkka.","Rozmixujte dohladka a vmíchejte kokosové mléko.","Podávejte s opraženými semínky a kapkou dýňového oleje."],
+  tip:"Na podzim upečte dýni předem v troubě – polévka bude sladší."},
+ {n:"Bramboračka po babičce",c:"Zahuštěné",t:"1 h",d:"Snadná",p:6,col:"#efe0c4",soup:"#c9a66b",v:yts("bramboračka recept"),
+  i:[[5,"ks","brambory"],[2,"ks","mrkve"],[1,"ks","petržel"],[0.25,"ks","celeru"],[30,"g","sušených hub"],[1,"ks","cibule"],[2,"lžíce","másla"],[2,"lžíce","hladké mouky"],[4,"stroužky","česneku"],[1.5,"l","vody"]],
+  s:["Houby namočte na 20 minut do vody.","Zeleninu a brambory nakrájejte na kostky a vařte s houbami v osolené vodě.","Z másla, mouky a cibule udělejte světlou jíšku.","Jíšku zalijte trochou polévky, rozšlehejte a vlijte zpět.","Provařte a dochuťte česnekem, majoránkou a pepřem."],
+  tip:"Houbovou vodu nevylévejte – je v ní nejvíc chuti."},
+ {n:"Rajská polévka",c:"Krémové",t:"35 min",d:"Snadná",p:4,col:"#ffc2b8",soup:"#c8321e",v:yts("rajská polévka recept"),
+  i:[[800,"g","zralých rajčat (nebo loupaná v plechovce)"],[1,"ks","cibule"],[2,"stroužky","česneku"],[1,"lžíce","cukru"],[600,"ml","vývaru"],[100,"ml","smetany"],[1,"hrst","bazalky"]],
+  s:["Cibuli a česnek zpěňte na olivovém oleji.","Přidejte rajčata a cukr, 10 minut duste.","Zalijte vývarem a vařte dalších 10 minut.","Rozmixujte a přeceďte přes síto.","Vmíchejte smetanu a podávejte s bazalkou."],
+  tip:"S vařenou rýží nebo těstovinami je z ní i lehký oběd."}
 ];
 const T=[
- {n:"Čirý vývar",s:"Základ polévek i omáček",k:["Kosti vždy zalévejte studenou vodou.","Pěnu sbírejte poctivě během prvních 30 minut.","Cibuli rozkrojte a opalte řezem na suché pánvi – dodá barvu.","Udržujte teplotu těsně pod varem.","Solte až po přecezení."]},
- {n:"Jíška bez hrudek",s:"Světlá, tmavá i cibulová",k:["Rozpusťte máslo a vsypte stejné množství mouky.","Míchejte na mírném ohni do požadované barvy.","Jíšku nechte trochu zchladnout.","Zalijte studenou tekutinou a hned rozšlehejte metlou."]},
- {n:"Broušení nože",s:"Na brusném kameni",k:["Kámen namočte na 10 minut do vody.","Držte úhel 15–20°, hřbet nože podložte dvěma mincemi pro kontrolu.","Táhněte čepel od paty ke špičce, 10× z každé strany.","Otřep odstraňte jemnou stranou kamene.","Ostrost vyzkoušejte na listu papíru."]},
- {n:"Kynuté těsto",s:"Na buchty, koláče, vánočku",k:["Kvásek: droždí, lžička cukru a vlažné mléko, 10 minut.","Suroviny mějte pokojové teploty.","Těsto hněťte, dokud se nepouští od mísy.","Nechte kynout v teple pod utěrkou na dvojnásobek.","Po vytvarování ještě 20 minut dokynout."]}
+ {n:"Čirý vývar",s:"Základ dobré polévky",k:["Kosti vždy zalévejte studenou vodou.","Pěnu sbírejte poctivě během prvních 30 minut.","Cibuli rozkrojte a opalte řezem na suché pánvi – dodá barvu.","Udržujte teplotu těsně pod varem.","Solte až po přecezení."]},
+ {n:"Jíška bez hrudek",s:"Na bramboračku i zelňačku",k:["Rozpusťte máslo a vsypte stejné množství mouky.","Míchejte na mírném ohni do požadované barvy.","Jíšku nechte trochu zchladnout.","Zalijte studenou tekutinou a hned rozšlehejte metlou."]},
+ {n:"Krémová polévka dohladka",s:"Dýňová, rajská, brokolicová",k:["Zeleninu krájejte na stejně velké kousky, uvaří se rovnoměrně.","Tekutiny dejte méně – doředit jde vždycky.","Mixujte až po krátkém zchladnutí, ponorný mixér držte u dna.","Pro sametovou strukturu přeceďte přes síto.","Smetanu přidávejte až nakonec a už nevařte."]},
+ {n:"Zavářky a dozdoby",s:"Nudle, knedlíčky, krutony",k:["Nudle vařte zvlášť, ať vývar nezakalí.","Játrové knedlíčky zavařte až do hotového vývaru.","Krutony opékejte na másle na sucho, solte až nakonec.","Bylinky sypte těsně před podáváním."]}
 ];
-const G=[["Svíčková s karlovarským knedlíkem","Nedělní oběd","#b8321f","#f2c14e"],["Kulajda s ztraceným vejcem","Polévka","#e7a03c","#fbf0d0"],["Kváskový bochník","Pečení","#8b5a2b","#e2a867"],["Jahodové knedlíky","Dezert","#d6455a","#fff0ee"],["Pečená kachna","Svátek","#6b3a1e","#e7a03c"],["Bramboráky","Klasika","#c98a2e","#f6d48a"]];
+const G=[["Kulajda se ztraceným vejcem","Jihočeská klasika","#f3e2b8","#fbf0d0"],["Hovězí vývar s nudlemi","Nedělní základ","#e7a03c","#fff3d6"],["Gulášová polévka","Do chladných dnů","#b5482a","#ffe3d6"],["Dýňový krém","Podzimní","#e9862b","#fff0de"],["Česnečka s krutony","Na zahřátí","#f1d98a","#fffbe8"],["Rajská s bazalkou","Letní","#c8321e","#ffecea"]];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const ICON={
  plate:`<ellipse cx="55" cy="62" rx="48" ry="34" fill="#fff"/><ellipse cx="55" cy="60" rx="34" ry="22" fill="#f6efe4"/><rect x="32" y="48" width="34" height="18" rx="8" fill="#8f4a22"/><path d="M36 52h28" stroke="#f2e1c1" stroke-width="6" stroke-linecap="round"/><circle cx="74" cy="58" r="9" fill="#f7efe0"/><circle cx="74" cy="58" r="3" fill="#b8321f"/>`,
- bowl:`<path d="M10 50h90a45 40 0 0 1-90 0z" fill="#1f1d1b"/><ellipse cx="55" cy="50" rx="45" ry="10" fill="#e7a03c"/><circle cx="45" cy="49" r="7" fill="#fff"/><circle cx="45" cy="49" r="3" fill="#f2c14e"/><path d="M62 47l8-3" stroke="#4f9a3a" stroke-width="3"/>`,
+ bowl:`<path d="M10 50h90a45 40 0 0 1-90 0z" fill="#1f1d1b"/><ellipse cx="55" cy="50" rx="45" ry="10" fill="SOUP"/><circle cx="40" cy="49" r="4" fill="#fff" opacity=".7"/><circle cx="70" cy="51" r="3" fill="#fff" opacity=".5"/><path d="M62 47l8-3" stroke="#4f9a3a" stroke-width="3"/>`,
  bread:`<path d="M12 70c0-30 20-44 43-44s43 14 43 44z" fill="#b9783c"/><path d="M35 40l10 22M55 36l0 24M75 40l-10 22" stroke="#f3d3a3" stroke-width="5" stroke-linecap="round"/><rect x="8" y="70" width="94" height="10" rx="5" fill="#8a5426"/>`,
  pan:`<circle cx="48" cy="58" r="38" fill="#1f1d1b"/><rect x="82" y="54" width="26" height="8" rx="4" fill="#1f1d1b"/><circle cx="48" cy="58" r="28" fill="#d99a3c"/><path d="M30 52c8-4 16 6 24 0s14 4 18 0" stroke="#a86520" stroke-width="3" fill="none"/>`,
  dumpling:`<ellipse cx="55" cy="72" rx="46" ry="14" fill="#fff"/><circle cx="38" cy="58" r="16" fill="#f7efe0"/><circle cx="66" cy="56" r="16" fill="#f7efe0"/><circle cx="52" cy="44" r="14" fill="#f7efe0"/><path d="M30 50c10 4 40 2 50-4" stroke="#f2c14e" stroke-width="5" stroke-linecap="round"/><circle cx="82" cy="70" r="7" fill="#d6455a"/>`
 };
-const svgIc=k=>`<svg viewBox="0 0 110 100" aria-hidden="true">${ICON[k]}</svg>`;
+const svgIc=c=>`<svg viewBox="0 0 110 100" aria-hidden="true">${ICON.bowl.replace("SOUP",c)}</svg>`;
 
 /* Recepty */
 const cats=["Vše",...new Set(R.map(r=>r.c))];let cat="Vše";
 $("cats").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
 const draw=()=>{const q=$("q").value.trim().toLowerCase();
  const list=R.map((r,i)=>({r,i})).filter(({r})=>(cat==="Vše"||r.c===cat)&&(!q||(r.n+" "+r.i.map(x=>x[2]).join(" ")).toLowerCase().includes(q)));
- $("rgrid").innerHTML=list.length?list.map(({r,i})=>`<button class="rc" data-i="${i}"><div class="art" style="background:${r.col}">${svgIc(r.ic)}<span class="tag">${esc(r.c)}</span>${r.v?'<span class="yt">▶ Video</span>':""}</div><div class="bd"><h3>${esc(r.n)}</h3><div class="meta"><span>⏱ ${esc(r.t)}</span><span>${esc(r.d)}</span><span>${r.i.length} surovin</span></div></div></button>`).join(""):`<div class="empty" style="grid-column:1/-1">Nic jsme nenašli. Zkuste jiné slovo.</div>`;};
+ $("rgrid").innerHTML=list.length?list.map(({r,i})=>`<button class="rc" data-i="${i}"><div class="art" style="background:${r.col}">${svgIc(r.soup)}<span class="tag">${esc(r.c)}</span>${r.v?'<span class="yt">▶ Video</span>':""}${r.week?'<span class="yt" style="top:auto;bottom:12px;left:12px;right:auto;background:var(--yel);color:#1f1d1b">Polévka týdne</span>':""}</div><div class="bd"><h3>${esc(r.n)}</h3><div class="meta"><span>⏱ ${esc(r.t)}</span><span>${esc(r.d)}</span><span>${r.i.length} surovin</span></div></div></button>`).join(""):`<div class="empty" style="grid-column:1/-1">Nic jsme nenašli. Zkuste jiné slovo.</div>`;};
 $("cats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;$("cats").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));draw();});
 $("q").addEventListener("input",draw);draw();
 
@@ -322,6 +371,9 @@ $("rgrid").addEventListener("click",e=>{const b=e.target.closest(".rc");if(b)ope
 $("dx").addEventListener("click",close);$("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")close();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("dlg").classList.contains("open"))close();});
 $("pm").addEventListener("click",()=>{if(por>1){por--;ingr();}});$("pp").addEventListener("click",()=>{if(por<20){por++;ingr();}});
+
+/* Polévka týdne */
+$("wkb").addEventListener("click",()=>{const i=R.findIndex(r=>r.week);if(i>=0)open(i);});
 
 /* Galerie */
 $("strip").innerHTML=G.map(([n,s,a,b],k)=>`<figure><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="${b}"/><circle cx="150" cy="160" r="112" fill="#000" opacity=".08"/><circle cx="150" cy="150" r="110" fill="#fff"/><circle cx="150" cy="150" r="82" fill="#f6efe4"/><ellipse cx="${135+k*4}" cy="148" rx="${50-k*2}" ry="${32+k}" fill="${a}"/><circle cx="185" cy="132" r="14" fill="#f2c14e"/><path d="M110 178c20 8 50 8 72-2" stroke="#4f9a3a" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M262 40v220M250 40v60a12 12 0 0 0 24 0V40" stroke="#1f1d1b" stroke-width="5" fill="none" opacity=".5"/></svg><figcaption>${esc(n)}<span>${esc(s)}</span></figcaption></figure>`).join("");
