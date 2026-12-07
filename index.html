@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kuchyně CHLAĎÁK – domácí recepty, video návody, ukázky jídel a postupy krok za krokem.">
+<title>Kuchyně CHLAĎÁK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+/* VOICE: domácí, srdečná kuchyně – sebevědomá, ne nóbl.
+   IDEA: kuchařská kartotéka a plakát z trhu – recepty jako kartičky, rajčatově červené pásy.
+   PICTURE: velký ilustrovaný hrnec na sporáku s párou, prkénko se zeleninou.
+   COLOUR/TYPE: rajčatová #b8321f, máslově žlutá #f2c14e, uhlová #1f1d1b na bílé; jediné písmo Nunito (plná čeština).
+   LAYOUT: plný červený úvod, mřížka karet, posuvná galerie, sloupec formuláře, tmavá patička. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#171412);--ink:light-dark(#1f1d1b,#f4eee8);--mut:light-dark(#6b625c,#b3a9a1);--red:#b8321f;--redd:light-dark(#8f2414,#d2533e);--yel:#f2c14e;--card:light-dark(#fff,#221d1a);--line:light-dark(#ece4dc,#3a322d);--soft:light-dark(#fbf5ef,#1d1916)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Nunito,system-ui,sans-serif;font-weight:900;letter-spacing:-.01em;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:22px}
+a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:0;font:800 16px Nunito,sans-serif;cursor:pointer;text-decoration:none;background:var(--red);color:#fff}
+.btn.alt{background:var(--yel);color:#1f1d1b}.btn:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.note{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--red);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:900 26px Nunito,sans-serif;text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:800;padding:8px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.top nav a:hover{background:rgba(255,255,255,.16)}
+@media(max-width:600px){.top nav{width:100%;overflow-x:auto;flex-wrap:nowrap}.top nav a{flex:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#uvod">Kuchyně CHLAĎÁK</a>
+  <nav aria-label="Hlavní menu"><a href="#recepty">Recepty</a><a href="#ukazky">Ukázky</a><a href="#postupy">Postupy</a><a href="#vzkazy">Vzkazy</a><a href="#kontakt">Kontakt</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--red);color:#fff;padding-top:clamp(24px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(40px,6vw,68px);margin-bottom:.3em}
+.hero p{font-size:18px;max-width:34em;margin:0 0 24px;color:#ffe9e2}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:clamp(28px,5vw,64px)}
+.hero .btn{background:#fff;color:var(--red)}
+.pic{width:100%;aspect-ratio:6/5;display:block}
+.steam path{animation:rise 4s ease-in-out infinite;transform-origin:center bottom}
+.steam path:nth-child(2){animation-delay:1.3s}.steam path:nth-child(3){animation-delay:2.6s}
+@keyframes rise{0%{opacity:0;transform:translateY(20px)}40%{opacity:.85}100%{opacity:0;transform:translateY(-30px)}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:1fr}.hero .pic{order:2}}
+</style>
+<section class="band hero" id="uvod"><div class="wrap">
+  <div>
+    <h1>Vařím poctivě, doma a rád se dělím</h1>
+    <p>Recepty z mé kuchyně – psané i natočené. Ukázky hotových jídel, postupy krok za krokem a místo, kde mi můžete nechat vzkaz i fotku svého výtvoru.</p>
+    <div class="cta"><a class="btn" href="#recepty">Prohlédnout recepty</a><a class="btn alt" href="#vzkazy">Nechat vzkaz</a></div>
+  </div>
+  <svg class="pic" viewBox="0 0 600 500" role="img" aria-label="Ilustrace: hrnec s kouřící polévkou na sporáku a prkénko se zeleninou">
+    <defs>
+      <linearGradient id="pot" x1="0" x2="1"><stop offset="0" stop-color="#2b2725"/><stop offset=".55" stop-color="#4a4441"/><stop offset="1" stop-color="#211e1c"/></linearGradient>
+      <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2a867"/><stop offset="1" stop-color="#b9783c"/></linearGradient>
+      <radialGradient id="tom" cx=".35" cy=".35"><stop offset="0" stop-color="#ff7a5c"/><stop offset="1" stop-color="#c22a14"/></radialGradient>
+      <g id="leaf"><path d="M0 0c10-14 26-16 34-12C28 2 14 8 0 0z" fill="#4f9a3a"/></g>
+    </defs>
+    <rect x="0" y="420" width="600" height="80" fill="#8f2414"/>
+    <rect x="0" y="412" width="600" height="12" fill="#f2c14e"/>
+    <ellipse cx="250" cy="410" rx="190" ry="16" fill="#000" opacity=".22"/>
+    <g class="steam" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8">
+      <path d="M200 150c-20-30 20-50 0-85"/><path d="M255 140c-22-34 22-56 0-95"/><path d="M310 150c-20-30 20-50 0-85"/>
+    </g>
+    <path d="M90 205h320l-18 190a20 20 0 0 1-20 18H128a20 20 0 0 1-20-18z" fill="url(#pot)"/>
+    <path d="M100 222h300" stroke="#6d6560" stroke-width="5"/>
+    <ellipse cx="250" cy="205" rx="168" ry="26" fill="#3a3533"/>
+    <ellipse cx="250" cy="205" rx="150" ry="19" fill="#e7a03c"/>
+    <circle cx="205" cy="203" r="9" fill="#f6d48a"/><circle cx="275" cy="200" r="7" fill="#c95b2b"/><circle cx="310" cy="207" r="8" fill="#f6d48a"/>
+    <use href="#leaf" x="232" y="204"/>
+    <rect x="50" y="232" width="48" height="18" rx="9" fill="#2b2725"/><rect x="402" y="232" width="48" height="18" rx="9" fill="#2b2725"/>
+    <g transform="translate(420 330)">
+      <rect x="0" y="40" width="170" height="44" rx="10" fill="url(#wood)"/><rect x="0" y="78" width="170" height="8" rx="4" fill="#94602f"/>
+      <circle cx="148" cy="28" r="22" fill="#000" opacity=".1"/>
+      <circle cx="46" cy="26" r="26" fill="url(#tom)"/><use href="#leaf" x="40" y="2" transform="rotate(-20 46 2)"/>
+      <circle cx="112" cy="30" r="18" fill="#f7efe0"/><path d="M98 30h28M112 16v28" stroke="#e4d6bd" stroke-width="2"/>
+      <path d="M140 34c8-20 22-26 30-22-4 14-16 22-30 22z" fill="#f2c14e"/>
+    </g>
+  </svg>
+</div></section>
+
+<style>
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 24px}
+.tools input{flex:1 1 220px;min-height:44px;font:16px Nunito;padding:0 16px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Nunito;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px}
+.rc{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit}
+.rc:hover{border-color:var(--red)}
+.rc .art{height:150px;display:grid;place-items:center;position:relative}
+.rc .art svg{width:110px;height:110px}
+.rc .tag{position:absolute;top:12px;left:12px;background:#fff;color:#1f1d1b;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px}
+.rc .yt{position:absolute;top:12px;right:12px;background:#1f1d1b;color:#fff;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px}
+.rc .bd{padding:16px 18px 18px}.rc h3{margin-bottom:.25em}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--mut);white-space:nowrap}
+.empty{padding:40px;text-align:center;color:var(--mut);border:2px dashed var(--line);border-radius:18px}
+</style>
+<section class="band" id="recepty"><div class="wrap">
+  <h2>Recepty</h2>
+  <p class="note">Ukázkové recepty – nahraďte je svými (stačí mi poslat text a odkaz na video).</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Hledat recept nebo surovinu…" aria-label="Hledat recept">
+    <div id="cats" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+  </div>
+  <div class="grid" id="rgrid"></div>
+</div></section>
+
+<style>
+.dlg{position:fixed;inset:0;z-index:50;background:rgba(20,14,10,.6);display:none;align-items:flex-start;justify-content:center;padding:clamp(0px,3vw,40px);overflow-y:auto}
+.dlg.open{display:flex}
+.sheet{background:var(--bg);border-radius:22px;max-width:880px;width:100%;overflow:hidden}
+.sheet .head{background:var(--red);color:#fff;padding:28px clamp(18px,4vw,40px);position:relative}
+.sheet .head h2{font-size:clamp(28px,4vw,40px);padding-right:50px}
+.sheet .head .meta{color:#ffe0d8}
+.x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--red);font:800 22px sans-serif;cursor:pointer}
+.sbody{padding:clamp(18px,4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px}
+.sbody ul{padding-left:1.1em;margin:0}.sbody li{margin:4px 0}
+.sbody ol{counter-reset:s;list-style:none;padding:0;margin:0}
+.sbody ol li{counter-increment:s;position:relative;padding:0 0 14px 48px}
+.sbody ol li::before{content:counter(s);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--yel);color:#1f1d1b;font:900 18px Nunito,sans-serif;display:grid;place-items:center}
+.frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;margin-bottom:24px;background:#000}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid{display:flex;gap:16px;align-items:center;background:#1f1d1b;color:#fff;border-radius:16px;padding:16px;text-decoration:none;margin-bottom:24px}
+.vid .pl{flex:none;width:72px;height:50px;border-radius:12px;background:#e62117;display:grid;place-items:center}
+.vid b{display:block;font-size:17px}.vid span{font-size:14px;color:#cfc8c2}
+.portion{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.portion button{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font:800 20px sans-serif;cursor:pointer}
+@media(max-width:700px){.sbody{grid-template-columns:1fr}}
+</style>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dt"><div class="sheet">
+  <div class="head"><button class="x" id="dx" aria-label="Zavřít">×</button><h2 id="dt"></h2><div class="meta" id="dm"></div></div>
+  <div class="sbody">
+    <div><h3>Suroviny</h3><div class="portion"><button id="pm" aria-label="Méně porcí">−</button><b id="pn"></b><button id="pp" aria-label="Více porcí">+</button></div><ul id="di"></ul></div>
+    <div><div id="dv"></div><h3>Postup</h3><ol id="ds"></ol><p id="dtip" class="note"></p></div>
+  </div>
+</div></div>
+
+<style>
+.gal{background:var(--soft)}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.strip figure{flex:0 0 min(78%,300px);scroll-snap-align:start;margin:0;background:var(--card);border-radius:18px;overflow:hidden;border:2px solid var(--line)}
+.strip svg{display:block;width:100%;aspect-ratio:1}
+.strip figcaption{padding:12px 16px;font-weight:700}.strip figcaption span{display:block;font-weight:400;font-size:14px;color:var(--mut)}
+.gnav{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:0;background:var(--red);color:#fff;font:800 20px sans-serif;cursor:pointer}
+</style>
+<section class="band gal" id="ukazky"><div class="wrap">
+  <h2>Ukázky mé práce</h2>
+  <p class="note">Ilustrační náhledy – sem patří vaše fotografie hotových jídel.</p>
+  <div class="strip" id="strip" tabindex="0" aria-label="Galerie hotových jídel"></div>
+  <div class="gnav"><button id="gp" aria-label="Předchozí">←</button><button id="gn" aria-label="Další">→</button></div>
+</div></section>
+
+<style>
+.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.tech details{border:2px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.tech summary{cursor:pointer;list-style:none;padding:20px 22px;display:flex;gap:14px;align-items:center;min-height:44px}
+.tech summary::-webkit-details-marker{display:none}
+.tech summary i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--yel);color:#1f1d1b;display:grid;place-items:center;font:900 20px Nunito,sans-serif;font-style:normal}
+.tech summary b{font:900 21px Nunito,sans-serif;font-weight:900;display:block}.tech summary span{font-size:14px;color:var(--mut)}
+.tech details[open] summary{border-bottom:2px solid var(--line)}
+.tech ol{margin:0;padding:18px 22px 22px 42px}.tech li{margin:6px 0}
+</style>
+<section class="band" id="postupy"><div class="wrap">
+  <h2>Postupy a techniky</h2>
+  <p>Základy, na kterých stojí většina mých receptů. Rozklikněte a vařte se mnou.</p>
+  <div class="tech" id="tech"></div>
+</div></section>
+
+<style>
+.msgs{background:var(--red);color:#fff}
+.mwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:start}
+.form{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(18px,3vw,30px);display:grid;gap:14px}
+.form label{font-weight:800;font-size:15px;display:grid;gap:6px}
+.form input,.form textarea{font:16px Nunito;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:44px}
+.form textarea{min-height:120px;resize:vertical}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:center;cursor:pointer}
+.drop img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.status{font-weight:700;min-height:1.4em}
+.list{display:grid;gap:16px}
+.m{background:var(--bg);color:var(--ink);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px}
+.m .av{width:44px;height:44px;border-radius:50%;background:var(--yel);color:#1f1d1b;display:grid;place-items:center;font:900 20px Nunito,sans-serif}
+.m p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.m img{display:block;max-width:100%;max-height:320px;border-radius:12px;margin-top:10px}
+.m small{color:var(--mut)}
+.msgs .note{color:#ffe0d8}
+.priv{margin-top:20px;background:rgba(0,0,0,.18);border-radius:16px;padding:16px 18px}
+.priv table{width:100%;border-collapse:collapse;font-size:14px}.priv td,.priv th{padding:6px 8px;border-bottom:1px solid rgba(255,255,255,.2);text-align:left}
+@media(max-width:760px){.mwrap{grid-template-columns:1fr}}
+</style>
+<section class="band msgs" id="vzkazy"><div class="wrap mwrap">
+  <div>
+    <h2>Nechte mi vzkaz</h2>
+    <p>Uvařili jste něco podle mě? Pochlubte se fotkou, napište, co se povedlo, nebo se zeptejte. Vzkaz i kontakt dorazí přímo mně – nikde se nezveřejňují.</p>
+    <form class="form" id="mf" name="vzkaz" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" action="/">
+      <input type="hidden" name="subject" value="Nový vzkaz z webu Kuchyně CHLAĎÁK">
+      <p hidden><label>Nevyplňujte: <input name="bot-field"></label></p>
+      <label>Jméno<input id="fn" name="jmeno" required maxlength="60" autocomplete="name"></label>
+      <label>Kontakt (e-mail nebo telefon)<input id="fc" name="kontakt" maxlength="100" autocomplete="email"></label>
+      <label>Vzkaz<textarea id="ft" name="vzkaz" required maxlength="1500"></textarea></label>
+      <label class="drop" id="drop"><img id="fprev" alt="" hidden><span id="fl">Přidat fotku (volitelné) – klikněte nebo přetáhněte</span><input id="ff" name="fotka" type="file" accept="image/*"></label>
+      <button class="btn" type="submit" id="fs">Odeslat vzkaz</button>
+      <div class="status" id="fst" role="status"></div>
+    </form>
+  </div>
+  <div>
+    <h3>Co se stane po odeslání</h3>
+    <div class="list">
+      <div class="m"><div class="av">1</div><div><b>Vzkaz mi dorazí</b><p>Včetně fotky, kterou přiložíte (max. 8 MB).</p></div></div>
+      <div class="m"><div class="av">2</div><div><b>Ozvu se vám</b><p>Pokud jste nechali e-mail nebo telefon, odpovím co nejdřív.</p></div></div>
+      <div class="m"><div class="av">3</div><div><b>Nejlepší výtvory sdílím</b><p>Se svolením vaši fotku rád ukážu na Instagramu a Facebooku.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.foot{background:#1f1d1b;color:#f4eee8}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:center}
+.soc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.soc a{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:18px;text-decoration:none;color:#fff;font-weight:800;min-height:64px}
+.soc a span{display:block;font-weight:400;font-size:13px;opacity:.85}
+.soc svg{flex:none;width:32px;height:32px}
+.ig{background:linear-gradient(135deg,#f9a03f,#d62976 55%,#7a3bd1)}.fb{background:#1877f2}.ytb{background:#e62117}
+.copy{margin-top:28px;font-size:14px;color:#a89f98}
+@media(max-width:700px){.foot .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band foot" id="kontakt"><div class="wrap">
+  <div><h2>Sledujte moji kuchyni</h2><p>Nová videa, fotky z kuchyně i rychlé tipy najdete na sociálních sítích. Napište mi tam, nebo zanechte vzkaz výše.</p></div>
+  <div class="soc">
+    <a class="ig" id="lig" href="https://www.instagram.com/"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg><div>Instagram<span>Fotky a stories</span></div></a>
+    <a class="fb" id="lfb" href="https://www.facebook.com/"><svg viewBox="0 0 24 24" fill="#fff"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg><div>Facebook<span>Novinky a akce</span></div></a>
+    <a class="ytb" id="lyt" href="https://www.youtube.com/"><svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="4" fill="#fff"/><path d="M10 9l5 3-5 3z" fill="#e62117"/></svg><div>YouTube<span>Video recepty</span></div></a>
+  </div>
+  <p class="copy" style="grid-column:1/-1">© <span id="yr"></span> Kuchyně CHLAĎÁK · Recepty a fotografie jsou majetkem autora.</p>
+</div></footer>
+
+<script>
+{
+/* === Upravte své odkazy ===
+   Video k receptu: přidejte yt:"ID_VIDEA" (část odkazu za watch?v=) – video se pak přehraje přímo na webu. */
+const SOCIAL={ig:"https://www.instagram.com/",fb:"https://www.facebook.com/",yt:"https://www.youtube.com/"};
+const yts=q=>"https://www.youtube.com/results?search_query="+encodeURIComponent(q);
+
+const R=[
+ {n:"Svíčková na smetaně",c:"Hlavní jídla",t:"3 h",d:"Střední",p:4,col:"#f2c14e",ic:"plate",v:yts("svíčková na smetaně recept"),
+  i:[[800,"g","hovězí zadní (válec)"],[150,"g","slaniny"],[2,"ks","mrkve"],[1,"ks","petržel"],[0.25,"ks","celeru"],[1,"ks","cibule"],[250,"ml","smetany ke šlehání"],[2,"lžíce","plnotučné hořčice"],[1,"lžíce","cukru"],[1,"ks","citron"],[5,"ks","kuliček nového koření"],[3,"ks","bobkové listy"]],
+  s:["Maso prošpikujte slaninou, osolte a opepřete.","Kořenovou zeleninu a cibuli nakrájejte na kostky a osmahněte do zlatova.","Přidejte maso, koření, zalijte vodou a duste přikryté v troubě 2,5 h při 160 °C.","Maso vyndejte, zeleninu rozmixujte s výpekem, přidejte smetanu a hořčici.","Dochuťte cukrem, citronem a solí. Podávejte s knedlíkem, brusinkami a šlehačkou."],
+  tip:"Omáčku nechte den odležet – druhý den je nejlepší."},
+ {n:"Kulajda",c:"Polévky",t:"45 min",d:"Snadná",p:4,col:"#fbe3a8",ic:"bowl",v:yts("kulajda recept"),
+  i:[[4,"ks","brambory"],[200,"g","hub (lesních nebo žampionů)"],[250,"ml","zakysané smetany"],[1,"lžíce","hladké mouky"],[4,"ks","vejce"],[1,"svazek","kopru"],[2,"lžíce","octa"],[1,"l","vody"]],
+  s:["Brambory nakrájejte na kostky a vařte v osolené vodě s kmínem.","Přidejte houby a vařte dalších 10 minut.","Smetanu rozmíchejte s moukou a vlijte do polévky, 5 minut provařte.","Dochuťte octem a koprem.","Do talíře přidejte ztracené vejce."],
+  tip:"Ztracené vejce: vodu s octem roztočte a vejce vpusťte do víru na 3 minuty."},
+ {n:"Domácí kváskový chléb",c:"Pečení",t:"24 h",d:"Náročná",p:1,col:"#e8c9a0",ic:"bread",v:yts("kváskový chléb postup"),
+  i:[[500,"g","chlebové mouky"],[350,"ml","vody"],[100,"g","aktivního kvásku"],[10,"g","soli"]],
+  s:["Smíchejte mouku a vodu, nechte 1 h odpočinout (autolýza).","Přidejte kvásek a sůl, zapracujte.","Během 4 hodin 4× přeložte těsto.","Vytvarujte bochník, dejte do ošatky a přes noc do lednice.","Pečte v litinovém hrnci 20 min pod pokličkou při 250 °C, pak 25 min bez ní při 230 °C."],
+  tip:"Chléb krájejte až po úplném vychladnutí."},
+ {n:"Bramboráky po babičce",c:"Hlavní jídla",t:"40 min",d:"Snadná",p:4,col:"#f6d48a",ic:"pan",v:yts("bramboráky recept"),
+  i:[[1,"kg","brambor"],[2,"ks","vejce"],[4,"stroužky","česneku"],[3,"lžíce","hladké mouky"],[1,"lžíce","majoránky"],[1,"lžička","kmínu"],[200,"ml","sádla nebo oleje"]],
+  s:["Brambory nastrouhejte najemno a vymačkejte přebytečnou vodu.","Přidejte vejce, prolisovaný česnek, mouku, majoránku, kmín a sůl.","Na rozpáleném tuku smažte tenké placky dozlatova z obou stran.","Nechte okapat na papírové utěrce."],
+  tip:"Škrob, který se usadí z vymačkané vody, vraťte zpět do těsta."},
+ {n:"Jahodové knedlíky z tvarohového těsta",c:"Sladké",t:"50 min",d:"Střední",p:4,col:"#ffc2b8",ic:"dumpling",v:yts("tvarohové knedlíky s jahodami"),
+  i:[[250,"g","tvarohu"],[1,"ks","vejce"],[150,"g","polohrubé mouky"],[20,"g","másla"],[300,"g","jahod"],[100,"g","másla na polití"],[50,"g","moučkového cukru"]],
+  s:["Smíchejte tvaroh, vejce, změklé máslo, mouku a špetku soli.","Těsto nechte 20 min odpočinout v chladu.","Obalte jahody těstem a uzavřete do kuliček.","Vařte v osolené vodě 6–8 minut.","Podávejte s rozpuštěným máslem, cukrem a tvarohem."],
+  tip:"Mokrýma rukama se těsto tvaruje mnohem snáz."},
+ {n:"Hovězí vývar",c:"Polévky",t:"5 h",d:"Snadná",p:6,col:"#f2c14e",ic:"bowl",v:yts("hovězí vývar postup"),
+  i:[[1,"kg","hovězích kostí"],[500,"g","hovězího žebra"],[2,"ks","mrkve"],[1,"ks","petržel"],[0.5,"ks","celeru"],[1,"ks","cibule"],[3,"l","studené vody"]],
+  s:["Kosti a maso zalijte studenou vodou a pomalu přiveďte k varu.","Sbírejte pěnu, dokud se netvoří.","Přidejte zeleninu a opálenou cibuli.","Táhněte 4–5 hodin těsně pod bodem varu.","Přeceďte přes plátno a osolte až nakonec."],
+  tip:"Vývar nesmí bublat – zůstane krásně čirý."}
+];
+const T=[
+ {n:"Čirý vývar",s:"Základ polévek i omáček",k:["Kosti vždy zalévejte studenou vodou.","Pěnu sbírejte poctivě během prvních 30 minut.","Cibuli rozkrojte a opalte řezem na suché pánvi – dodá barvu.","Udržujte teplotu těsně pod varem.","Solte až po přecezení."]},
+ {n:"Jíška bez hrudek",s:"Světlá, tmavá i cibulová",k:["Rozpusťte máslo a vsypte stejné množství mouky.","Míchejte na mírném ohni do požadované barvy.","Jíšku nechte trochu zchladnout.","Zalijte studenou tekutinou a hned rozšlehejte metlou."]},
+ {n:"Broušení nože",s:"Na brusném kameni",k:["Kámen namočte na 10 minut do vody.","Držte úhel 15–20°, hřbet nože podložte dvěma mincemi pro kontrolu.","Táhněte čepel od paty ke špičce, 10× z každé strany.","Otřep odstraňte jemnou stranou kamene.","Ostrost vyzkoušejte na listu papíru."]},
+ {n:"Kynuté těsto",s:"Na buchty, koláče, vánočku",k:["Kvásek: droždí, lžička cukru a vlažné mléko, 10 minut.","Suroviny mějte pokojové teploty.","Těsto hněťte, dokud se nepouští od mísy.","Nechte kynout v teple pod utěrkou na dvojnásobek.","Po vytvarování ještě 20 minut dokynout."]}
+];
+const G=[["Svíčková s karlovarským knedlíkem","Nedělní oběd","#b8321f","#f2c14e"],["Kulajda s ztraceným vejcem","Polévka","#e7a03c","#fbf0d0"],["Kváskový bochník","Pečení","#8b5a2b","#e2a867"],["Jahodové knedlíky","Dezert","#d6455a","#fff0ee"],["Pečená kachna","Svátek","#6b3a1e","#e7a03c"],["Bramboráky","Klasika","#c98a2e","#f6d48a"]];
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const ICON={
+ plate:`<ellipse cx="55" cy="62" rx="48" ry="34" fill="#fff"/><ellipse cx="55" cy="60" rx="34" ry="22" fill="#f6efe4"/><rect x="32" y="48" width="34" height="18" rx="8" fill="#8f4a22"/><path d="M36 52h28" stroke="#f2e1c1" stroke-width="6" stroke-linecap="round"/><circle cx="74" cy="58" r="9" fill="#f7efe0"/><circle cx="74" cy="58" r="3" fill="#b8321f"/>`,
+ bowl:`<path d="M10 50h90a45 40 0 0 1-90 0z" fill="#1f1d1b"/><ellipse cx="55" cy="50" rx="45" ry="10" fill="#e7a03c"/><circle cx="45" cy="49" r="7" fill="#fff"/><circle cx="45" cy="49" r="3" fill="#f2c14e"/><path d="M62 47l8-3" stroke="#4f9a3a" stroke-width="3"/>`,
+ bread:`<path d="M12 70c0-30 20-44 43-44s43 14 43 44z" fill="#b9783c"/><path d="M35 40l10 22M55 36l0 24M75 40l-10 22" stroke="#f3d3a3" stroke-width="5" stroke-linecap="round"/><rect x="8" y="70" width="94" height="10" rx="5" fill="#8a5426"/>`,
+ pan:`<circle cx="48" cy="58" r="38" fill="#1f1d1b"/><rect x="82" y="54" width="26" height="8" rx="4" fill="#1f1d1b"/><circle cx="48" cy="58" r="28" fill="#d99a3c"/><path d="M30 52c8-4 16 6 24 0s14 4 18 0" stroke="#a86520" stroke-width="3" fill="none"/>`,
+ dumpling:`<ellipse cx="55" cy="72" rx="46" ry="14" fill="#fff"/><circle cx="38" cy="58" r="16" fill="#f7efe0"/><circle cx="66" cy="56" r="16" fill="#f7efe0"/><circle cx="52" cy="44" r="14" fill="#f7efe0"/><path d="M30 50c10 4 40 2 50-4" stroke="#f2c14e" stroke-width="5" stroke-linecap="round"/><circle cx="82" cy="70" r="7" fill="#d6455a"/>`
+};
+const svgIc=k=>`<svg viewBox="0 0 110 100" aria-hidden="true">${ICON[k]}</svg>`;
+
+/* Recepty */
+const cats=["Vše",...new Set(R.map(r=>r.c))];let cat="Vše";
+$("cats").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+const draw=()=>{const q=$("q").value.trim().toLowerCase();
+ const list=R.map((r,i)=>({r,i})).filter(({r})=>(cat==="Vše"||r.c===cat)&&(!q||(r.n+" "+r.i.map(x=>x[2]).join(" ")).toLowerCase().includes(q)));
+ $("rgrid").innerHTML=list.length?list.map(({r,i})=>`<button class="rc" data-i="${i}"><div class="art" style="background:${r.col}">${svgIc(r.ic)}<span class="tag">${esc(r.c)}</span>${r.v?'<span class="yt">▶ Video</span>':""}</div><div class="bd"><h3>${esc(r.n)}</h3><div class="meta"><span>⏱ ${esc(r.t)}</span><span>${esc(r.d)}</span><span>${r.i.length} surovin</span></div></div></button>`).join(""):`<div class="empty" style="grid-column:1/-1">Nic jsme nenašli. Zkuste jiné slovo.</div>`;};
+$("cats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;$("cats").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));draw();});
+$("q").addEventListener("input",draw);draw();
+
+/* Detail receptu */
+let cur=null,por=1,lastFocus=null;
+const fmt=n=>{const v=Math.round(n*100)/100;return String(v).replace(".",",");};
+const ingr=()=>{const k=por/cur.p;$("pn").textContent=por+(por===1?" porce":por<5?" porce":" porcí");$("di").innerHTML=cur.i.map(([a,u,n])=>`<li><b style="white-space:nowrap">${fmt(a*k)} ${esc(u)}</b> ${esc(n)}</li>`).join("");};
+const open=i=>{cur=R[i];por=cur.p;lastFocus=document.activeElement;
+ $("dt").textContent=cur.n;$("dm").innerHTML=`<span>${esc(cur.c)}</span><span>⏱ ${esc(cur.t)}</span><span>${esc(cur.d)}</span>`;
+ $("dv").innerHTML=cur.yt?`<div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/${esc(cur.yt)}" title="Video: ${esc(cur.n)}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`:cur.v?`<a class="vid" href="${esc(cur.v)}" target="_blank" rel="noopener"><div class="pl"><svg width="22" height="22" viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z" fill="#fff"/></svg></div><div><b>Video recept na YouTube</b><span>Podívejte se, jak to dělám krok za krokem</span></div></a>`:"";
+ $("ds").innerHTML=cur.s.map(s=>`<li>${esc(s)}</li>`).join("");$("dtip").textContent=cur.tip?"Tip: "+cur.tip:"";
+ ingr();$("dlg").classList.add("open");document.body.style.overflow="hidden";$("dx").focus();};
+const close=()=>{$("dlg").classList.remove("open");document.body.style.overflow="";lastFocus&&lastFocus.focus();};
+$("rgrid").addEventListener("click",e=>{const b=e.target.closest(".rc");if(b)open(+b.dataset.i);});
+$("dx").addEventListener("click",close);$("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")close();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("dlg").classList.contains("open"))close();});
+$("pm").addEventListener("click",()=>{if(por>1){por--;ingr();}});$("pp").addEventListener("click",()=>{if(por<20){por++;ingr();}});
+
+/* Galerie */
+$("strip").innerHTML=G.map(([n,s,a,b],k)=>`<figure><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="${b}"/><circle cx="150" cy="160" r="112" fill="#000" opacity=".08"/><circle cx="150" cy="150" r="110" fill="#fff"/><circle cx="150" cy="150" r="82" fill="#f6efe4"/><ellipse cx="${135+k*4}" cy="148" rx="${50-k*2}" ry="${32+k}" fill="${a}"/><circle cx="185" cy="132" r="14" fill="#f2c14e"/><path d="M110 178c20 8 50 8 72-2" stroke="#4f9a3a" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M262 40v220M250 40v60a12 12 0 0 0 24 0V40" stroke="#1f1d1b" stroke-width="5" fill="none" opacity=".5"/></svg><figcaption>${esc(n)}<span>${esc(s)}</span></figcaption></figure>`).join("");
+const step=d=>{const s=$("strip"),w=s.querySelector("figure").offsetWidth+18;s.scrollBy({left:d*w,behavior:"smooth"});};
+$("gp").addEventListener("click",()=>step(-1));$("gn").addEventListener("click",()=>step(1));
+$("strip").addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();step(1);}if(e.key==="ArrowLeft"){e.preventDefault();step(-1);}});
+
+/* Postupy */
+$("tech").innerHTML=T.map((t,k)=>`<details${k===0?" open":""}><summary><i>${k+1}</i><div><b>${esc(t.n)}</b><span>${esc(t.s)}</span></div></summary><ol>${t.k.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></details>`).join("");
+
+/* Sociální sítě */
+$("lig").href=SOCIAL.ig;$("lfb").href=SOCIAL.fb;$("lyt").href=SOCIAL.yt;
+$("yr").textContent=new Date().getFullYear();
+
+/* Vzkazy – Netlify Forms */
+let file=null;
+const st=t=>$("fst").textContent=t;
+const pick=f=>{if(!f||!f.type.startsWith("image/"))return;if(f.size>7.5*1024*1024){st("Fotka je příliš velká (max. 7,5 MB).");return;}file=f;$("fprev").src=URL.createObjectURL(f);$("fprev").hidden=false;$("fl").textContent=f.name+" – klikněte pro změnu";};
+$("ff").addEventListener("change",e=>pick(e.target.files[0]));
+$("drop").addEventListener("dragover",e=>e.preventDefault());
+$("drop").addEventListener("drop",e=>{e.preventDefault();const f=e.dataTransfer.files[0];if(f){const dt=new DataTransfer();dt.items.add(f);$("ff").files=dt.files;pick(f);}});
+try{const d=localStorage.getItem("kch-draft");if(d){const o=JSON.parse(d);$("fn").value=o.n||"";$("ft").value=o.t||"";}}catch(e){}
+["fn","ft"].forEach(id=>$(id).addEventListener("input",()=>{try{localStorage.setItem("kch-draft",JSON.stringify({n:$("fn").value,t:$("ft").value}));}catch(e){}}));
+$("mf").addEventListener("submit",async e=>{e.preventDefault();$("fs").disabled=true;st("Odesílám…");
+ try{const r=await fetch("/",{method:"POST",body:new FormData(e.target)});if(!r.ok)throw 0;
+  st("Děkuji! Váš vzkaz mi dorazil.");e.target.reset();file=null;$("fprev").hidden=true;$("fl").textContent="Přidat fotku (volitelné) – klikněte nebo přetáhněte";try{localStorage.removeItem("kch-draft");}catch(x){}
+ }catch(err){st("Vzkaz se nepodařilo odeslat. Zkuste to prosím znovu.");}
+ $("fs").disabled=false;});
+}
+</script>
+</body>
+</html>
